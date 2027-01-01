@@ -2,12 +2,19 @@
 
 这是一个**纯静态**介绍/下载页：`index.html`、`styles.css`、`app.js`、`assets/`、`feiyu.apk`、`version.json`。没有构建步骤，没有外部字体、CDN、统计或追踪脚本。
 
+## 当前发布
+
+- 仓库：`https://github.com/zheyi-optm/feiyu-bot`（`main` 分支根目录）
+- 下载页：**`https://zheyi-optm.github.io/feiyu-bot/`**（2027-01-01 已开启 Pages 并上线）
+- APK：`https://zheyi-optm.github.io/feiyu-bot/feiyu.apk`
+- 本次更新为壳 **v1.0.2**（2027-01-02：应用内检查更新 + 沿用 v1.0.1 补齐的 M6 附件 `.gif/.json/.csv` 文件选择类型；656,926 字节，版本信息以 `version.json` 为准）。线上若仍是 v1.0.0，重新上传 `feiyu.apk`、`version.json`、`index.html`（以及本 README）后生效；**首次升级到带应用内检查更新的版本仍需手动覆盖安装一次**。
+
 ## 发布到 GitHub Pages
 
 1. 在 GitHub 建仓库（例如 `feiyu`），把 **本目录里的文件** 放到仓库根（或你选定的 Pages 发布目录，例如 `/docs`）：`index.html`、`styles.css`、`app.js`、`assets/`、`feiyu.apk`、`version.json`、`.nojekyll`。
 2. 仓库 Settings → Pages：选择对应分支/目录，保存。
-3. 等 Pages 构建完成，打开 `https://<你的用户名>.github.io/<仓库名>/`，确认 APK 下载按钮可下载、页面截图加载正常。
-4. “版本更新”就是替换新的 `feiyu.apk` 和 `version.json`（同一目录、同一 commit）；`version.json` 里的 `size` / `sha256` / `signerSha256` / `notes` 由 `android/build.ps1` 自动生成。
+3. 等 Pages 构建完成，打开 `https://<你的用户名>.github.io/<仓库名>/`，确认 APK 下载按钮可下载、页面截图加载正常。（当前仓库已按此开启。）
+4. “版本更新”就是替换新的 `feiyu.apk` 和 `version.json`（同一目录、同一 commit）；`version.json` 里的 `size` / `sha256` / `signerSha256` / `notes` 由 `android/build.ps1` 自动生成。**必须同时上传 APK 和 `version.json`**：旧的/未更新的 `version.json` 会让应用内检查看不到新版，或指向旧安装包。`versionCode` 必须递增。
 
 ## 绝对不要上传
 
@@ -26,7 +33,9 @@
 - “打开网页版”只做一次顶层跳转：输入 `https://…` 后跳到用户自己的电脑页面。GitHub 静态页本身不连接电脑、不读 fish 数据、不提供实时聊天。
 - 截图来自本机 390×844 的真实页面（测试鱼数据）；为演示只隐藏了名称里的“（M1 测试鱼）”测试后缀，未改动任何功能或数据。截图的页面/文件在电脑上，APK 中没有。
 - 图标、默认鱼头像来自用户提供的参考图。**公开/商业发布前请确认参考图的再分发权利**；说明见 `../plugin/icon.SOURCE.md` 和 `../plugin/web/assets/README.md`。
-- 当前前端没有在 APK 内实现“自动检查更新”；更新方式是回到本页下载新版并覆盖安装（同签名密钥）。`version.json` 已包含版本/哈希信息，后续接入自动检查更新时可直接读取它。
+- **应用内检查更新（v1.0.2 起）**：壳冷启动约 1.8 秒后自动请求本目录的 `version.json`（`https://zheyi-optm.github.io/feiyu-bot/version.json`），用 `versionCode`（缺失时回退 `versionName`）与已安装版本比较；有新版时弹原生对话框显示版本/大小/更新说明，点“更新”用系统浏览器打开 `version.json` 的 `apk` 链接（当前 `feiyu.apk`），下载后由系统安装器覆盖安装（同签名）。不静默安装、不申请安装权限。连接/离线页底部和 APK 内网页“设置 → 手机壳（APK）”也有“检查更新”。旧版 v1.0.0/v1.0.1 没有此功能，仍需手动更新一次。自动检查在无网络或 GitHub Pages 不可达时静默；手动检查会提示失败。
+- 更新清单和下载地址写死在 `android/src/com/feiyu/app/MainActivity.java` 的 `UPDATE_MANIFEST_URL`（当前仓库/域名）；若以后换仓库或域名，必须同步改它并重新构建壳。下载链接只接受同主机/同端口/同目录的 HTTPS 地址；清单字段 `apk` 为相对路径或同目录绝对地址。
+- 2027-01-01 首次上线时，手机端曾出现“页面和 PNG 图标已显示、4 张截图暂时空白，重连/刷新后恢复”。已核对：GitHub Pages 对 `/assets/screenshots/*.webp` 返回 `200 image/webp`，远端字节与本地逐字节一致，图片本身可正常解码；文件没有丢。刚开启 Pages、刚上传后若遇到同样情况，先确认 Actions 的 Pages 构建完成，再刷新/重新连接（必要时换网络）；若仍不显示，再检查浏览器是否支持 WebP。
 
 ## 构建与重新生成
 
