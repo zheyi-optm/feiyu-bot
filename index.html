@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#eef3ff">
+  <title>肥鱼 · 把电脑上的她放进口袋里</title>
+  <meta name="description" content="肥鱼是跑在 DeepSeek Harness 里的本地陪伴插件。下载 Android 套壳 App，用手机连接电脑上的同一个她；页面、数据和访问令牌仍留在自己的电脑里。">
+  <meta property="og:title" content="肥鱼 · 把电脑上的她放进口袋里">
+  <meta property="og:description" content="本地陪伴插件肥鱼的 Android 手机壳下载页。电脑负责她的大脑、记忆和日记；手机只是窗口。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/app-icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="肥鱼首页">
+        <img src="./assets/app-icon.png" width="36" height="36" alt="" class="brand__icon">
+        <span class="brand__name">肥鱼</span>
+        <span class="brand__tag">飞鱼</span>
+      </a>
+      <nav class="topbar__nav" aria-label="页面导航">
+        <a href="#features">功能</a>
+        <a href="#shots">截图</a>
+        <a href="#start">开始使用</a>
+        <a href="#privacy">边界</a>
+      </nav>
+      <a class="btn btn-primary btn-sm topbar__cta" href="./feiyu.apk" download>下载 APK</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> M6 · Android 手机壳</p>
+          <h1>把电脑上的她，<br>放进口袋里。</h1>
+          <p class="lead">肥鱼是跑在 <strong>DeepSeek Harness</strong> 里的本地陪伴插件。电脑负责她的大脑、记忆和日记；手机网页和这个套壳 App 只是窗口——还是<strong>同一条鱼</strong>，不会多出第二份她。</p>
+          <div class="hero__actions">
+            <a class="btn btn-primary btn-lg" href="./feiyu.apk" download>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              下载 Android 版
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#start">先看看怎么用</a>
+          </div>
+          <ul class="chips" aria-label="手机壳特点">
+            <li>Android 8+</li>
+            <li>只申请网络权限</li>
+            <li>只走 HTTPS</li>
+            <li>不内置令牌和鱼数据</li>
+          </ul>
+          <p class="hero__meta"><span data-version>v1.0.0</span> · <span data-size>约 638 KB</span> · 配合肥鱼插件 <span data-plugin>0.4.0+</span></p>
+        </div>
+
+        <div class="hero__art" aria-label="手机页面预览">
+          <div class="blob blob--one" aria-hidden="true"></div>
+          <div class="blob blob--two" aria-hidden="true"></div>
+          <div class="phone phone--hero">
+            <img src="./assets/screenshots/fish-list.webp" width="780" height="1688" alt="肥鱼手机页面：鱼名片列表，显示小肥鱼的头像、在线状态和最近聊天预览。" fetchpriority="high">
+          </div>
+          <div class="float-card float-card--one"><span class="pulse" aria-hidden="true"></span><span><strong>在线</strong><small>她在这里</small></span></div>
+          <div class="float-card float-card--two"><small>她自己决定怎么分句</small><strong>像发消息一样</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">WHY IT FEELS DIFFERENT</p>
+          <h2>不是把网页塞进壳里那么简单。</h2>
+          <p>手机上的每一条消息、每一次记忆，最后都落在电脑工作区的文件里。壳只负责把那个窗口做好。</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 12c2.2-4.2 6.3-7 11.2-6 3.2.6 6 2.8 7.4 6-1.5 3.1-4.2 5.4-7.4 6-4.9 1-9-1.8-11.2-6zM21.2 12c1.5-1 2.4-2.6 2.8-4.2.9 3.2.2 6.6-2 9-.4-1.7-.8-3.3-2-4.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="8.2" cy="11.1" r=".9" fill="currentColor"/></svg></span>
+            <div><h3>同一份她</h3><p>手机打开的就是电脑上那条鱼：同一个 DSH 会话、同一份人格和记忆。手机只做显示与输入，不另存一份主数据。</p></div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="4" y="4.5" width="16" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 20 7 16.8M15.5 20l1.5-3.2M8 9.5h8M8 13h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <div><h3>她自己的空间</h3><p>首页先是鱼名片；点名片接着聊，点头像进入她的空间：会话、记忆、日记、知识库、性格与设置都挂在每条鱼名下。</p></div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H18v15H6.5A2.5 2.5 0 0 1 4 16.5v-10zM8 4v15M11.5 8h3.5M11.5 11.5h2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3>像真人一样发消息</h3><p>分几条、每条停多久，由她按 <code>feiyu-bubble-v1</code> 自己决定；手机逐条出现，带着“正在输入…”。</p></div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 4h10.5A3.5 3.5 0 0 1 19 7.5V20H8.5A3.5 3.5 0 0 1 5 16.5V4zM8.5 20v-3.5H19M9 8.2h6M9 12h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3>记忆长在文件里</h3><p>人格是 Markdown，记忆是 JSONL，日记与反思也是文件。人能读、能改、能备份，不锁进一个黑盒数据库。</p></div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="4" y="2.5" width="16" height="19" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 6.5h5M10 17.5h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <div><h3>出门也能到</h3><p>通过同一账号的 Tailscale Serve HTTPS 9443 访问，不依赖同一个 Wi-Fi，也不需要把电脑暴露到公网。</p></div>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="13" r="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 9.5V13l2.6 1.8M9 2.8h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <div><h3>会想起你，但只在电脑醒着时</h3><p>主动开口和肥鱼闹钟在 DSH 运行期间工作，不唤醒电脑、不做系统定时任务；预算只提醒和警告，不会突然中断聊天。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shots-section" id="shots">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">SCREENS</p>
+          <h2>都是真页面，不是概念图。</h2>
+          <p>下面是在 390px 宽真实页面上截的图，用的是测试鱼数据。真正的页面、会话和资料都在电脑上。</p>
+        </header>
+        <div class="shots" tabindex="0" aria-label="页面截图，可横向滚动">
+          <figure class="shot">
+            <div class="phone phone--shot"><img src="./assets/screenshots/fish-list.webp" width="780" height="1688" loading="lazy" alt="鱼名片列表：小肥鱼的头像、在线状态和最近消息预览。"></div>
+            <figcaption><strong>先看到鱼，不是一长串会话</strong><span>点名片接着上次的话说；点头像去她的空间。</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--shot"><img src="./assets/screenshots/chat.webp" width="780" height="1688" loading="lazy" alt="聊天页：多条短气泡、流式回复和输入框。"></div>
+            <figcaption><strong>同一个会话，真的在聊</strong><span>历史、流式、分条气泡、离线提示与输入框。</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--shot"><img src="./assets/screenshots/knowledge.webp" width="780" height="1688" loading="lazy" alt="她空间里的知识库目录：她的书架、找找看、添加长文。"></div>
+            <figcaption><strong>知识库在手机上是“看”优先</strong><span>书架、搜索、上传都在她的空间里；文件仍然放在电脑工作区。</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="phone phone--shot"><img src="./assets/screenshots/fish-settings.webp" width="780" height="1688" loading="lazy" alt="每条鱼自己的设置：默认预设、头像、资料、唤醒、主动开口、预算、闹钟等目录。"></div>
+            <figcaption><strong>每条鱼一套自己的设置</strong><span>目录式折叠，点开才出现控件；主题色、明暗和日期都在应用内完成。</span></figcaption>
+          </figure>
+        </div>
+        <p class="shots__hint">手机上可左右滑动图片。</p>
+      </div>
+    </section>
+
+    <section class="section start" id="start">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">GET STARTED</p>
+          <h2>第一次连接，四步就够了。</h2>
+          <p>这个 APK 是一个套壳窗口，不是离线聊天软件。电脑和 DSH 必须开着，手机才能找到她。</p>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3>电脑开好大脑</h3>
+            <p>在 DSH 桌面版安装并启用肥鱼插件（<span data-plugin>0.4.0+</span>），保持 DSH 运行。鱼的数据都留在电脑工作区。</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3>把门开在 HTTPS 上</h3>
+            <p>电脑上启用 <strong>Tailscale Serve HTTPS 9443 → 127.0.0.1:8790</strong>；手机和电脑登录同一个 Tailscale 账号。不要直连 8790，也不要改用 http://。</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3>浏览器先登一次</h3>
+            <p>手机浏览器打开 <code>https://你的电脑…:9443/</code>，输入电脑上肥鱼生成的访问令牌。令牌只在你电脑的工作区里，不在这个页面里。</p>
+          </li>
+          <li class="step">
+            <span class="step__num">4</span>
+            <h3>装上手机壳</h3>
+            <p>下载并安装 APK。第一次打开会请你填同一个 HTTPS 地址；之后登录状态由 WebView 的 Cookie 保持，鱼数据始终从电脑实时读取。</p>
+          </li>
+        </ol>
+
+        <details class="trouble">
+          <summary>连不上？先检查这几件事</summary>
+          <ul>
+            <li>电脑必须开着，DSH 和肥鱼插件正在运行；电脑关机时她不在线是正常的。</li>
+            <li>手机装好 Tailscale 并登录和电脑同一个账号，再打开电脑上配置的 HTTPS 9443 地址。</li>
+            <li>先在手机浏览器打开同一个地址，确认能看到登录页和鱼列表；APK 打开的是同一份网页。</li>
+            <li>地址栏要写完整，包括端口，例如 <code>https://电脑的 Tailscale 域名:9443/</code>；这个应用不接受 http://。</li>
+            <li>刚装好插件或刚重启 DSH 时，等几秒再试；访问令牌不要发到公开页面或聊天记录里。</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="section launcher-section" id="launcher">
+      <div class="wrap">
+        <div class="launcher">
+          <div class="launcher__copy">
+            <p class="eyebrow">ALREADY SET UP?</p>
+            <h2>已经准备好了？直接打开网页版。</h2>
+            <p>输入你电脑的 Tailscale HTTPS 地址，去手机浏览器里的同一个她。这个页面只负责<strong>跳转</strong>——GitHub 上的静态页无法直接连接你家电脑。</p>
+          </div>
+          <form class="launcher__form" id="launcher-form" novalidate>
+            <label class="sr-only" for="launcher-url">电脑的 HTTPS 地址</label>
+            <input id="launcher-url" name="url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://你的电脑….ts.net:9443/" aria-describedby="launcher-hint launcher-error">
+            <button class="btn btn-primary" type="submit">打开网页版</button>
+            <p class="launcher__error" id="launcher-error" role="alert" hidden></p>
+            <p class="launcher__hint" id="launcher-hint">只接受 https:// 地址。手机需要已经连上同一个 Tailscale 账号；本页不保存你输入的内容。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="wrap">
+        <div class="download-card">
+          <div class="download-card__copy">
+            <p class="eyebrow">DOWNLOAD</p>
+            <h2>肥鱼手机壳 <span class="version-pill" data-version>v1.0.0</span></h2>
+            <p>给 Android 8 及以上用的 WebView 壳。它只加载你填写的 HTTPS 地址，不把网页、鱼数据或访问令牌打进安装包。</p>
+            <div class="download-actions">
+              <a class="btn btn-primary btn-lg" href="./feiyu.apk" download>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                下载 feiyu.apk
+              </a>
+              <a class="btn btn-ghost" href="#start">安装与连接说明</a>
+            </div>
+            <p class="download-meta"><span data-version>v1.0.0</span> · <span data-size>约 638 KB</span> · Android 8+ · 构建于 <time data-date>2027-01-01</time></p>
+          </div>
+          <aside class="release-card">
+            <h3>这一版有什么</h3>
+            <ul class="release-notes" data-notes>
+              <li>首个手机壳：填写 HTTPS 地址连接电脑上的肥鱼（推荐 Tailscale Serve HTTPS 9443）。</li>
+              <li>不内置网页、鱼数据或访问令牌；只申请 INTERNET 权限，不允许明文 HTTP。</li>
+              <li>登录状态由 WebView Cookie 保持；头像/文档上传走系统文件选择器。</li>
+              <li>日期/时间改由飞鱼自己的选择器；返回键优先关闭选择器/弹层。</li>
+              <li>记忆 JSONL 导出可选择保存位置。</li>
+            </ul>
+            <details class="hash-details">
+              <summary>文件校验与签名</summary>
+              <dl>
+                <div><dt>APK SHA-256</dt><dd><code data-sha>见 version.json</code></dd></div>
+                <div><dt>签名证书 SHA-256</dt><dd><code data-signer>见 version.json</code></dd></div>
+              </dl>
+              <p>覆盖安装请使用同一个签名密钥（本项目的 keystore 只保存在制作者电脑，不随站点发布）。</p>
+            </details>
+            <p class="release-note">手机壳版本独立于肥鱼插件：网页内容由电脑实时提供，更新插件后不用重装 APK；壳本身更新时，回到本页下载并覆盖安装即可。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section privacy" id="privacy">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">BOUNDARIES</p>
+          <h2>它是什么，不是什么。</h2>
+        </header>
+        <div class="boundary-grid">
+          <article class="boundary">
+            <h3>壳里没有什么</h3>
+            <p>APK 里只有 WebView 壳、首次连接页、图标和启动画面。没有聊天记录、记忆、人格文件、访问令牌，也没有打包网页源码；所以换主题、改页面、改插件，都不需要重装 APK。</p>
+          </article>
+          <article class="boundary">
+            <h3>只走 HTTPS</h3>
+            <p>应用禁用明文 HTTP，只接受 <code>https://</code> 地址；证书校验失败会直接拦住，不提供“忽略证书”的按钮。推荐且当前验证的主路径是 Tailscale Serve HTTPS 9443。</p>
+          </article>
+          <article class="boundary">
+            <h3>这个页面不陪你聊天</h3>
+            <p>它是 GitHub Pages 上的静态介绍和下载页，不能直接读取你电脑上的鱼或发消息。真正的实时页面由电脑上的肥鱼插件提供；“打开网页版”只是跳到那个地址。</p>
+          </article>
+        </div>
+        <div class="privacy-note">
+          <strong>隐私小结</strong>
+          <p>手机只申请网络权限；登录 Cookie 保存在应用的 WebView 私有目录，电脑和鱼的数据仍只在你的工作区里。这个页面没有外部字体、统计脚本或追踪代码。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img src="./assets/app-icon.png" width="30" height="30" alt="" class="brand__icon">
+        <span><strong>肥鱼</strong><small>本地优先的陪伴插件 · 跑在 DeepSeek Harness 里</small></span>
+      </div>
+      <nav class="footer__nav" aria-label="页脚导航">
+        <a href="#top">回到顶部</a>
+        <a href="#start">使用说明</a>
+        <a href="./feiyu.apk" download>下载 APK</a>
+      </nav>
+    </div>
+    <p class="footer__note">电脑要开着，DSH 和肥鱼插件要运行；手机只是窗口，不是第二个大脑。</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

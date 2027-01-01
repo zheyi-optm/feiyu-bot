@@ -1,0 +1,19 @@
+{
+    "app":  "feiyu-android-shell",
+    "versionName":  "1.0.0",
+    "versionCode":  10000,
+    "minAndroid":  26,
+    "minPluginVersion":  "0.4.0",
+    "apk":  "feiyu.apk",
+    "size":  652830,
+    "sha256":  "3897eef6dbfb989cbe5b8e34a4190b7b8d15c23da4bcd026d0bb006ff8199fef",
+    "signerSha256":  "624276a406182408b83dcdcfadfa3ef83a96e50bddd284b768de76465ebc50dc",
+    "builtAt":  "2027-01-01T09:53:36Z",
+    "notes":  [
+                  "首个手机壳：填写 HTTPS 地址连接电脑上的肥鱼（推荐 Tailscale Serve HTTPS 9443）。",
+                  "不内置网页、鱼数据或访问令牌；只申请 INTERNET 权限，不允许明文 HTTP。",
+                  "登录状态由 WebView Cookie 保持；头像/文档上传走系统文件选择器。",
+                  "日期/时间改由飞鱼自己的选择器；返回键优先关闭选择器/弹层。",
+                  "记忆 JSONL 导出可选择保存位置。"
+              ]
+}
